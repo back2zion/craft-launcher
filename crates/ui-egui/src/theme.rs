@@ -173,7 +173,7 @@ fn visuals(t: &Tokens) -> Visuals {
     v.extreme_bg_color = t.sunken;
     v.text_edit_bg_color = Some(t.sunken);
     v.faint_bg_color = t.sunken;
-    v.code_bg_color = t.sunken;
+    v.code.bg_color = t.sunken;
     v.window_stroke = Stroke::new(1.0, t.line_strong);
     v.window_corner_radius = CornerRadius::ZERO;
     v.menu_corner_radius = CornerRadius::ZERO;
